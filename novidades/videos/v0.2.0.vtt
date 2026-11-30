@@ -1,0 +1,129 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.863
+Chegou a versão 0.2.0 do Pylot.One:
+
+2
+00:00:03.913 --> 00:00:07.372
+bots de ponta a ponta, e sistemas e páginas que já nascem prontos.
+
+3
+00:00:09.772 --> 00:00:11.671
+A tela de bots foi redesenhada.
+
+4
+00:00:11.721 --> 00:00:14.942
+Peço ao Lino, o bot da loja, um botão de voltar ao topo.
+
+5
+00:00:14.992 --> 00:00:16.363
+Ele abre um agente no projeto.
+
+6
+00:00:16.413 --> 00:00:19.370
+Quando termina, a resposta chega formatada, em blocos:
+
+7
+00:00:19.420 --> 00:00:21.848
+os passos, os arquivos e o que foi verificado.
+
+8
+00:00:21.898 --> 00:00:25.165
+E a conversa mostra quanto tempo ele trabalhou e quantos agentes abriu.
+
+9
+00:00:27.765 --> 00:00:30.789
+Os ajustes viraram linhas, cada uma com a resposta atual.
+
+10
+00:00:30.839 --> 00:00:32.902
+Mudo o rótulo do bot e ele salva sozinho.
+
+11
+00:00:32.952 --> 00:00:35.207
+Mais abaixo, dá para duplicar ou arquivar.
+
+12
+00:00:35.257 --> 00:00:37.929
+Nos detalhes fica a atividade, agrupada por situação.
+
+13
+00:00:37.979 --> 00:00:40.395
+E o botão Testar bot confere se ele está pronto,
+
+14
+00:00:40.445 --> 00:00:41.727
+sem enviar nada ao modelo.
+
+15
+00:00:44.527 --> 00:00:46.926
+O bot também pode propor uma rotina pela conversa,
+
+16
+00:00:46.976 --> 00:00:49.049
+e ela só vale depois que você ligar.
+
+17
+00:00:49.099 --> 00:00:51.335
+Na rotina, entrou o campo Pronto quando:
+
+18
+00:00:51.385 --> 00:00:53.490
+com o objetivo cumprido, ela se desliga.
+
+19
+00:00:53.540 --> 00:00:55.896
+E os grupos agora são editados pela própria tela.
+
+20
+00:00:58.396 --> 00:01:01.060
+Cada bot pode ter o seu próprio bot do Telegram.
+
+21
+00:01:01.110 --> 00:01:05.154
+As perguntas chegam por lá, com botões, e há avisos e horário de silêncio.
+
+22
+00:01:07.054 --> 00:01:09.865
+Peça um sistema, e o app parte de um esqueleto com login,
+
+23
+00:01:09.915 --> 00:01:13.404
+várias empresas, cadastros e telas prontas, com modelos por segmento.
+
+24
+00:01:13.454 --> 00:01:15.465
+Uma landing page é montada em menos de um minuto,
+
+25
+00:01:15.515 --> 00:01:18.137
+em HTML, CSS e JavaScript puros.
+
+26
+00:01:20.137 --> 00:01:24.148
+A Antigravity CLI, do Google, entra com os mesmos recursos das demais:
+
+27
+00:01:24.198 --> 00:01:26.659
+terminais, orquestração, aprovações e bots.
+
+28
+00:01:28.659 --> 00:01:30.424
+E os limites ficaram mais firmes:
+
+29
+00:01:30.474 --> 00:01:33.993
+o bot não digita senha, código de verificação nem dados de cartão.
+
+30
+00:01:34.043 --> 00:01:35.504
+Ele pede para você digitar.
+
+31
+00:01:37.404 --> 00:01:40.227
+Atualize pelo app e coloque os seus bots para trabalhar.
+
+32
+00:01:40.277 --> 00:01:41.283
+Até a próxima versão.

@@ -2,6 +2,118 @@
   "esquema": 1,
   "versoes": [
     {
+      "versao": "0.2.0",
+      "data": "2026-11-30",
+      "titulo": "Bots de ponta a ponta, sistemas e páginas prontos",
+      "resumo": "Os bots ganharam tela nova, rotinas, perguntas pelo Telegram e um computador mais seguro. O app também passa a montar sistemas SaaS e landing pages a partir de esqueletos, e a Antigravity CLI entra no conjunto.",
+      "itens": [
+        {
+          "tipo": "tela",
+          "area": "Bots",
+          "destaque": true,
+          "titulo": "Tela de bots redesenhada",
+          "texto": "A conversa mostra quanto o bot trabalhou, o resultado com o próximo passo e as respostas em blocos e formatadas. Os ajustes viraram linhas que salvam sozinhas, o bot tem um cartão de prontidão com \"Testar bot\", e há a visão de atividade. Também dá para duplicar e arquivar bots."
+        },
+        {
+          "tipo": "novo",
+          "area": "Esqueletos",
+          "destaque": true,
+          "titulo": "Kit para criar sistemas SaaS",
+          "texto": "Peça um sistema e o app parte de um esqueleto com login, várias empresas, cadastros e telas prontas, com modelos por segmento, dados de exemplo e máscaras brasileiras. Pedidos de financeiro e outros recursos avançados ligam módulos prontos."
+        },
+        {
+          "tipo": "novo",
+          "area": "Esqueletos",
+          "destaque": true,
+          "titulo": "Landing page em menos de um minuto",
+          "texto": "O app monta a página em HTML, CSS e JavaScript puros a partir de um modelo do segmento, em uma chamada, com blocos, telas de produto, fotos e tema."
+        },
+        {
+          "tipo": "novo",
+          "area": "Terminais",
+          "destaque": true,
+          "titulo": "Antigravity CLI homologada",
+          "texto": "A CLI do Google (agy) entra com os mesmos recursos das demais: terminais, orquestração, aprovações e bots. A Gemini CLI passa a ser legada."
+        },
+        {
+          "tipo": "novo",
+          "area": "Bots",
+          "destaque": true,
+          "titulo": "Rotinas que sabem quando terminou",
+          "texto": "Rotina com \"Pronto quando\", retorno agendado, rotina que só avisa, e o bot pode propor uma rotina pela conversa."
+        },
+        {
+          "tipo": "novo",
+          "area": "Bots",
+          "titulo": "O bot aprende com a sua revisão",
+          "texto": "Skills e lembranças que o bot propõe só valem depois que você revisa. Dá para gravar os passos feitos no computador e transformá-los em skill, e guardar preferências suas que valem para os bots."
+        },
+        {
+          "tipo": "novo",
+          "area": "Canais",
+          "destaque": true,
+          "titulo": "Cada bot com o seu Telegram, perguntas respondidas por lá",
+          "texto": "Um bot pode ter o próprio bot do Telegram. Perguntas do bot chegam com botões, e há avisos, horário de silêncio e destino das rotinas."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Computador dos bots",
+          "titulo": "Computador que abre sozinho e pede ajuda",
+          "texto": "A miniatura aparece na conversa quando o bot navega. Ele pede ajuda quando precisa de você, tem campo mascarado para senha, reconhece CAPTCHA e guarda o histórico do que fez."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Bots",
+          "titulo": "Gerenciar pela tela",
+          "texto": "Edite grupos, exclua com confirmação, renomeie seções, apague tokens, abra e edite skills, adie itens e acompanhe o trabalho do grupo com o botão Parar."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Resultados",
+          "titulo": "Nomes curtos na aba Resultados",
+          "texto": "Cada entrega ganha um nome curto e legível, sem os restos de resposta do terminal."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Interface",
+          "titulo": "Abas da lateral direita em uma linha",
+          "texto": "As abas não quebram mais em duas linhas."
+        },
+        {
+          "tipo": "desempenho",
+          "area": "Bots",
+          "titulo": "Turnos mais leves",
+          "texto": "O bot consulta memória e skills quando precisa, fecha o terminal ocioso, tem teto de tempo por pedido e um \"Parar\" que não derruba o terminal."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Bots",
+          "titulo": "Respostas não se perdem",
+          "texto": "Os envios entram numa fila que sobrevive a falhas e reinícios, mensagens seguidas são juntadas e erros da CLI aparecem com o motivo."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Bots",
+          "titulo": "Permissão só quando o menu está na tela",
+          "texto": "O app não digita a aprovação antes de a pergunta aparecer no terminal."
+        },
+        {
+          "tipo": "seguranca",
+          "area": "Bots",
+          "destaque": true,
+          "titulo": "Limites mais firmes",
+          "texto": "Comandos bloqueados valem em todos os terminais do bot, projeto confiável cuja configuração mudou volta a perguntar, e o bot não digita senha, código de verificação nem dados de cartão: pede para você digitar."
+        }
+      ],
+      "video": {
+        "arquivo": "videos/v0.2.0.mp4",
+        "capa": "videos/v0.2.0.jpg",
+        "legendas": "videos/v0.2.0.vtt",
+        "titulo": "Tour da 0.2.0: bots de ponta a ponta",
+        "duracao": "1:45"
+      }
+    },
+    {
       "versao": "0.1.22",
       "data": "2026-11-26",
       "titulo": "Bots que não deixam pedido pela metade",
