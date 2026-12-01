@@ -2,6 +2,78 @@
   "esquema": 1,
   "versoes": [
     {
+      "versao": "0.3.0",
+      "data": "2026-11-30",
+      "titulo": "Pylot.One no celular",
+      "resumo": "Acompanhe e opere os terminais do computador pelo celular ou por outro navegador, com um QR Code e criptografia de ponta a ponta. A página do que você está construindo agora abre ao lado do terminal.",
+      "video": {
+        "arquivo": "videos/v0.3.0.mp4",
+        "capa": "videos/v0.3.0.jpg",
+        "legendas": "videos/v0.3.0.vtt",
+        "titulo": "Tour da 0.3.0: o Pylot.One no celular",
+        "duracao": "1:11"
+      },
+      "itens": [
+        {
+          "tipo": "tela",
+          "area": "Acesso remoto",
+          "destaque": true,
+          "titulo": "Seus terminais no celular",
+          "texto": "Ligue o acesso remoto, aponte a câmera para o QR Code e acompanhe os terminais ao vivo no celular, no tablet ou em outro navegador, em modo terminal ou conversa. Os dados viajam cifrados de ponta a ponta. O recurso é experimental e começa desligado."
+        },
+        {
+          "tipo": "novo",
+          "area": "Acesso remoto",
+          "destaque": true,
+          "titulo": "Você escolhe o que cada aparelho pode fazer",
+          "texto": "Ao conectar, confira o número de seis dígitos e escolha: só acompanhar, controlar terminais e bots, ou também responder pedidos de permissão. Dá para revogar um aparelho a qualquer momento ou derrubar tudo de uma vez."
+        },
+        {
+          "tipo": "novo",
+          "area": "Terminais",
+          "destaque": true,
+          "titulo": "Prévia da página ao lado do terminal",
+          "texto": "Quando um terminal anuncia um servidor local, a página abre ao lado dele, com divisória ajustável. Pelo botão da prévia você escolhe o endereço, recolhe e reabre."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Navegador",
+          "titulo": "Você vê qual agente está clicando",
+          "texto": "O cursor sobre a página mostra o nome do agente e o ponto real do clique ou da digitação, e os agentes passam a preferir o navegador do próprio app."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Menu",
+          "titulo": "Conectar o celular em um clique",
+          "texto": "O menu lateral ganhou o botão \"Conectar celular\", e \"Acesso remoto\" e \"Gerenciar projetos\" aparecem em Configurações."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Acesso remoto",
+          "titulo": "Ligado quando você precisar",
+          "texto": "Opções para manter o acesso remoto ligado ao abrir o app e impedir o computador de suspender enquanto ele estiver ligado. As duas vêm desligadas."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Terminais",
+          "titulo": "Modelo de cada agente com a versão",
+          "texto": "Os painéis mostram o nome do modelo com a versão, mesmo quando a CLI foi aberta com um apelido curto."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Terminais",
+          "titulo": "Grade ocupa toda a altura",
+          "texto": "Os terminais deixaram de ficar presos à altura inicial em telas altas."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Interface",
+          "titulo": "Nomes mais claros",
+          "texto": "Itens do menu do macOS em português e a tela de pesquisa agora se chama \"Perfis de pesquisa\"."
+        }
+      ]
+    },
+    {
       "versao": "0.2.0",
       "data": "2026-11-30",
       "titulo": "Bots de ponta a ponta, sistemas e páginas prontos",
