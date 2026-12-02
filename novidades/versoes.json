@@ -2,6 +2,134 @@
   "esquema": 1,
   "versoes": [
     {
+      "versao": "0.4.0",
+      "data": "2026-12-02",
+      "titulo": "Qualidade do código e novos layouts",
+      "resumo": "Veja a saúde do seu projeto num mapa em 3D com nota e correção em um clique. O app ganhou três layouts, uma tela para conversar com qualquer CLI e um chat de ajuda.",
+      "video": {
+        "arquivo": "videos/v0.4.0.mp4",
+        "capa": "videos/v0.4.0.jpg",
+        "legendas": "videos/v0.4.0.vtt",
+        "titulo": "Tour da 0.4.0: qualidade do código e novos layouts",
+        "duracao": "1:28"
+      },
+      "itens": [
+        {
+          "tipo": "tela",
+          "area": "Qualidade",
+          "destaque": true,
+          "titulo": "Qualidade do código em um mapa",
+          "texto": "Abra a Qualidade pela barra dos terminais e veja o projeto como uma cidade em 3D, um grafo de módulos e uma nota de 0 a 100, com indicadores por categoria. O que não foi medido aparece como \"—\", nunca como zero."
+        },
+        {
+          "tipo": "novo",
+          "area": "Qualidade",
+          "destaque": true,
+          "titulo": "Peça a correção com um clique",
+          "texto": "Escolha um arquivo, um módulo, um indicador ou tudo de uma vez: o app envia o pedido a um terminal, com a lista dos problemas, e a reanálise mostra o que mudou."
+        },
+        {
+          "tipo": "novo",
+          "area": "Qualidade",
+          "titulo": "Detalhes de código limpo, arquitetura e testes",
+          "texto": "Subblocos mostram código limpo, tipagem fraca, maus cheiros, módulos e SOLID, arquitetura, testes, evolução e dependências, cada um com nota e onde está o problema."
+        },
+        {
+          "tipo": "seguranca",
+          "area": "Qualidade",
+          "titulo": "Auditorias de Segurança e LGPD por agente (experimental)",
+          "texto": "Por clique, um agente Claude Code lê o projeto e registra achados de segurança e de LGPD. Elas pedem o Claude instalado, usam a sua cota e ainda não têm confinamento do sistema operacional: rode em projetos em que você confia."
+        },
+        {
+          "tipo": "tela",
+          "area": "Interface",
+          "destaque": true,
+          "titulo": "Três layouts: Profissional, Foco e Conversa",
+          "texto": "Escolha como o app se apresenta na primeira abertura ou em Preferências > Aparência. O Profissional é o de sempre; o Foco limpa a tela; o Conversa põe o chat no centro. Dá para trocar a qualquer momento pelo menu ou pela busca de comandos."
+        },
+        {
+          "tipo": "tela",
+          "area": "Conversas",
+          "destaque": true,
+          "titulo": "Converse com qualquer CLI, sem ver terminal",
+          "texto": "No layout Conversa, abra uma conversa, escolha a CLI e o modelo, anexe arquivos, dite por voz e troque de projeto no meio. O histórico fica guardado e a visão de terminal continua a um clique."
+        },
+        {
+          "tipo": "novo",
+          "area": "Ajuda",
+          "destaque": true,
+          "titulo": "Chat de ajuda no canto da tela",
+          "texto": "Pergunte como fazer algo no app: ele explica, leva você até a tela e propõe a mudança, que só é aplicada com o seu clique."
+        },
+        {
+          "tipo": "tela",
+          "area": "Início",
+          "titulo": "Boas-vindas para quem está começando",
+          "texto": "Sem nenhum projeto, o Início mostra como abrir uma pasta, criar ou clonar um projeto e os primeiros passos."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Terminais",
+          "titulo": "Tela sem terminal aberto redesenhada",
+          "texto": "As CLIs instaladas aparecem em cartões, com versão e atalho de 1 a 9, e as que faltam dizem o motivo."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Terminais",
+          "titulo": "Conversa do terminal com campo mais confortável",
+          "texto": "O campo de mensagem do modo chat ocupa a largura certa em todos os layouts e cresce com o texto."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Terminais",
+          "titulo": "Menu na aba de arquivo",
+          "texto": "O clique direito na aba de um arquivo ou página agora oferece Copiar e Fechar."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Orquestração",
+          "titulo": "Menos recusas para os agentes do Claude",
+          "texto": "Fora do ritmo Rigoroso, o app não nega mais comandos só porque o card limita os arquivos: valem a lista de permitidos, os bloqueios rígidos e o sandbox. A edição de arquivos continua presa ao escopo."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Bots",
+          "titulo": "Aviso de canal pode ser fechado",
+          "texto": "O aviso de canal desligado ganhou um X e não volta depois de fechado. O pedido de bot que não abre diz o motivo e leva aos ajustes."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Terminais",
+          "titulo": "Terminais alinhados ao reabrir",
+          "texto": "Terminais restaurados com a tela oculta não aparecem mais com linhas quebradas."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Terminais",
+          "titulo": "Modo chat volta a mostrar a conversa",
+          "texto": "Corrigido o erro \"Não foi possível ler a conversa agora\" no app instalado."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Terminais",
+          "titulo": "O pedido de correção é enviado de primeira",
+          "texto": "Em terminal recém-aberto, o app espera a CLI ficar pronta antes de confirmar o envio."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Voz",
+          "titulo": "Modelo de voz não aparece mais como corrompido à toa",
+          "texto": "Quando só a data do arquivo muda, o app confere o conteúdo antes de acusar problema."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Bots",
+          "titulo": "Barra de gravação não cobre o computador do bot",
+          "texto": "A caixa de áudio fica ancorada no campo de mensagem."
+        }
+      ]
+    },
+    {
       "versao": "0.3.0",
       "data": "2026-11-30",
       "titulo": "Pylot.One no celular",
