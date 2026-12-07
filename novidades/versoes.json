@@ -2,6 +2,98 @@
   "esquema": 1,
   "versoes": [
     {
+      "versao": "0.5.0",
+      "data": "2026-12-07",
+      "titulo": "O app no navegador e a CLI própria",
+      "resumo": "Opere o Pylot.One inteiro pelo navegador e entre pela sua conta de qualquer lugar. Converse com a CLI do Pylot.One enquanto suas CLIs trabalham por trás, atualize as CLIs pelo rodapé e comece projetos a partir de centenas de modelos novos.",
+      "video": {
+        "arquivo": "videos/v0.5.0.mp4",
+        "capa": "videos/v0.5.0.jpg",
+        "legendas": "videos/v0.5.0.vtt",
+        "titulo": "Tour da 0.5.0: o app no navegador e a CLI própria",
+        "duracao": "1:48"
+      },
+      "itens": [
+        {
+          "tipo": "tela",
+          "area": "Acesso remoto",
+          "destaque": true,
+          "titulo": "O Pylot.One inteiro no navegador",
+          "texto": "Em Conectar remoto, abra a interface de operação em qualquer navegador: escolha o workspace, use os Terminais com grade, Canvas, modo chat e Explorer e acompanhe Bots e Automações. Configurações e o Mapa de qualidade continuam só no computador, e tudo passa pelo mesmo canal cifrado do celular."
+        },
+        {
+          "tipo": "novo",
+          "area": "Acesso remoto",
+          "destaque": true,
+          "titulo": "Entre pela sua conta, de qualquer lugar",
+          "texto": "Ligue o acesso pela conta em Conectar remoto e entre no navegador com o seu login, sem gerar código na hora. Aparecem os seus computadores e os terminais abertos em cada um. O primeiro acesso de cada navegador é aprovado no computador ou num aparelho já liberado, e desligar retira o acesso na hora."
+        },
+        {
+          "tipo": "desempenho",
+          "area": "Acesso remoto",
+          "titulo": "Digitação sem atraso no terminal do navegador",
+          "texto": "A letra aparece na hora enquanto o eco do computador chega, o terminal do navegador ocupa todo o espaço da janela e, se a conexão cair, a tela volta certa em menos de 2 segundos."
+        },
+        {
+          "tipo": "tela",
+          "area": "CLI própria",
+          "destaque": true,
+          "titulo": "Converse com o Pylot.One no terminal",
+          "texto": "Abra um terminal com a CLI do Pylot.One: você conversa com ela, e o Claude Code, o Codex ou outra CLI instalada faz o trabalho no projeto por trás. Cada resposta mostra quem respondeu, o modelo e o tempo, e o \"/\" lista as skills e os comandos do projeto. O que pediria aprovação é recusado, nunca aprovado sozinho."
+        },
+        {
+          "tipo": "novo",
+          "area": "CLI própria",
+          "titulo": "Conexões, APIs e regras da CLI própria",
+          "texto": "Em IA > CLI própria, escolha as CLIs e APIs que ela pode usar, adicione APIs de mais de 200 provedores (a conexão é testada antes e a chave fica no cofre) e crie regras com a ordem de uso e a troca de conexão quando a cota acaba."
+        },
+        {
+          "tipo": "novo",
+          "area": "Terminais",
+          "destaque": true,
+          "titulo": "Atualize as CLIs pelo rodapé",
+          "texto": "No layout Profissional, o indicador ao lado de Portas mostra as versões instaladas e atualiza uma CLI ou todas de uma vez, em segundo plano. A checagem automática é opcional."
+        },
+        {
+          "tipo": "novo",
+          "area": "Terminais",
+          "titulo": "DeepSeek Harness nos terminais",
+          "texto": "A CLI dsh abre em terminal e no modo chat e pode coordenar o trabalho como orquestradora. Como agente, membro de squad e bot ela ainda não está liberada."
+        },
+        {
+          "tipo": "novo",
+          "area": "Bots",
+          "titulo": "MiniMax Code e Z Code nos bots",
+          "texto": "As duas CLIs que já abriam nos terminais agora podem ser escolhidas ao criar, ajustar e importar um bot."
+        },
+        {
+          "tipo": "novo",
+          "area": "Projetos",
+          "destaque": true,
+          "titulo": "Mais de 190 modelos novos de sistema",
+          "texto": "O catálogo de sistemas prontos ganhou modelos de indústria, alimentos, logística, construção, esporte, cultura e serviços, como fundições, queijarias, marinas, usinas de concreto, escolas de mergulho e teatros. Peça o sistema do seu ramo e o app parte do modelo certo."
+        },
+        {
+          "tipo": "novo",
+          "area": "Projetos",
+          "titulo": "Mais de 230 modelos novos de landing page",
+          "texto": "Páginas de venda de software e sites de negócios locais para centenas de segmentos, com fotos coerentes com o ramo. A página continua pronta em segundos, numa chamada só."
+        },
+        {
+          "tipo": "novo",
+          "area": "Projetos",
+          "titulo": "Integrações com APIs públicas",
+          "texto": "O piloto encontra APIs por serviço ou capacidade num índice com mais de 2.600 entradas e aplica receitas prontas, como CEP, clima e webhooks do GitHub, com a chave sempre no servidor do projeto."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Projetos",
+          "titulo": "Mudanças em sistemas existentes mais certeiras",
+          "texto": "Ao evoluir um sistema já criado, o app usa operações prontas para cadastros, listagens, indicadores, Kanban, calendário e regras de unicidade, com menos código escrito à mão."
+        }
+      ]
+    },
+    {
       "versao": "0.4.0",
       "data": "2026-12-02",
       "titulo": "Qualidade do código e novos layouts",
