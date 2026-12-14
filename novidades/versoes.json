@@ -2,6 +2,106 @@
   "esquema": 1,
   "versoes": [
     {
+      "versao": "0.6.0",
+      "data": "2026-12-14",
+      "titulo": "Radar, Fluxos e o consumo à vista",
+      "resumo": "Acompanhe o trabalho inteiro no Radar, veja para onde vão os tokens e escolha quanto cada tarefa carrega, troque de conta quando a cota acabar e monte fluxos de bots com GitHub.",
+      "video": { "arquivo": "videos/v0.6.0.mp4", "capa": "videos/v0.6.0.jpg", "legendas": "videos/v0.6.0.vtt", "titulo": "Tour da 0.6.0: Radar, Fluxos e consumo", "duracao": "1:17" },
+      "itens": [
+        {
+          "tipo": "tela",
+          "area": "Terminais",
+          "destaque": true,
+          "titulo": "Radar: o trabalho inteiro numa tela",
+          "texto": "O Radar é o terceiro modo dos Terminais, ao lado da grade e do Canvas. Ele mostra as tarefas, os agentes em volta do orquestrador, o que está esperando a sua decisão e a conversa na mesma tela. Sem orquestrador aberto, basta escrever: o app abre um com a sua mensagem. Atalho: ⌘⇧X no Mac e Ctrl+Shift+X no Windows."
+        },
+        {
+          "tipo": "tela",
+          "area": "Fluxos",
+          "destaque": true,
+          "titulo": "Fluxos de bots com GitHub (experimental)",
+          "texto": "Desenhe o caminho de uma issue ou de um pull request: gatilho, bot, condição, aprovação e ação no GitHub. Há modelos prontos de engenharia, atendimento e governança, e a falha de um passo pode ser resolvida num terminal com um clique. Nesta versão, os passos de bot só rodam com bots Codex em Mac com Apple Silicon."
+        },
+        {
+          "tipo": "tela",
+          "area": "Consumo",
+          "destaque": true,
+          "titulo": "Veja para onde vão os seus tokens",
+          "texto": "O botão Tokens, ao lado do Mapa, mostra o consumo do projeto: um mapa do seu harness por CLI, o gasto por dia e o contexto ao longo das sessões. A análise só roda quando você clica em Analisar, usa o Claude Code e conta na sua cota."
+        },
+        {
+          "tipo": "novo",
+          "area": "Consumo",
+          "destaque": true,
+          "titulo": "Escolha quanto cada tarefa carrega",
+          "texto": "Quatro níveis de consumo, separados do ritmo: Mínimo, Econômico, Equilibrado e Pleno. O Econômico mantém os seus MCPs, skills e a busca na web; só o Mínimo desliga o ambiente. O padrão continua Pleno."
+        },
+        {
+          "tipo": "novo",
+          "area": "Contas e cotas",
+          "destaque": true,
+          "titulo": "Cotas e várias contas sem sair do app",
+          "texto": "O rodapé e o menu de uso mostram a cota de cada CLI e quando ela reinicia. Cadastre mais de uma conta, troque com um clique e decida o que acontece com as sessões abertas. A troca automática quando o limite estoura é Beta e vem desligada."
+        },
+        {
+          "tipo": "novo",
+          "area": "Terminais",
+          "titulo": "Muse Code nos terminais",
+          "texto": "O Muse Code entra no catálogo de CLIs, com cota, conversa em modo chat e a opção de coordenar o trabalho como orquestrador."
+        },
+        {
+          "tipo": "novo",
+          "area": "Terminais",
+          "titulo": "Quanto custou a última tarefa",
+          "texto": "No Claude Code, no Codex e na Antigravity, o medidor do painel mostra os tokens da última tarefa e uma nota de aproveitamento do contexto."
+        },
+        {
+          "tipo": "novo",
+          "area": "Suporte",
+          "destaque": true,
+          "titulo": "Relate um problema de dentro do app",
+          "texto": "O botão no cabeçalho envia o seu relato para a nossa equipe. Antes de enviar, você vê o print e os registros do app, com dados sensíveis mascarados, e decide se eles vão junto. Precisa estar conectado à sua conta."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Conhecimento",
+          "destaque": true,
+          "titulo": "O grafo virou um cérebro",
+          "texto": "O Conhecimento ganhou um grafo em forma de cérebro e três colunas: filtros, grafo e uma conversa para buscar o que o app sabe sobre o projeto."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Terminais",
+          "titulo": "Ritmo, consumo e modo em um clique",
+          "texto": "Os botões do topo viraram três seletores compactos, cada um com a explicação de todas as opções."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Terminais",
+          "titulo": "Orquestrador e agentes perguntam menos",
+          "texto": "Com o nível Total confirmado, o projeto passa a ser Autônomo: a dúvida de um agente vai ao orquestrador, em vez de ficar parada no terminal esperando o seu clique."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Qualidade",
+          "titulo": "Segurança e LGPD analisadas no seu computador",
+          "texto": "A auditoria de Segurança e LGPD do mapa de qualidade agora roda localmente, em segundos e sem precisar de nenhuma CLI. Cada pedido de correção abre um terminal próprio, sem interromper o que já está em andamento."
+        },
+        {
+          "tipo": "seguranca",
+          "area": "Geral",
+          "titulo": "Nada é apagado sem você confirmar",
+          "texto": "Apagar uma conversa, uma chave ou um acesso agora pede confirmação, com Cancelar em foco."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Geral",
+          "titulo": "Enviar, teclado e janelas pequenas",
+          "texto": "O botão de ajuda não cobre mais o Enviar, os diálogos seguram o foco do teclado, o terminal no celular não perde mais teclas e várias telas se ajustam melhor a janelas estreitas."
+        }
+      ]
+    },
+    {
       "versao": "0.5.0",
       "data": "2026-12-07",
       "titulo": "O app no navegador e a CLI própria",

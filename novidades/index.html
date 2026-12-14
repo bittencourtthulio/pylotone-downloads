@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Novidades do Pylot.One</title>
-  <meta name="description" content="Tudo o que mudou no Pylot.One, versão a versão: telas novas, melhorias, correções e segurança. Versão mais recente: 0.5.0.">
+  <meta name="description" content="Tudo o que mudou no Pylot.One, versão a versão: telas novas, melhorias, correções e segurança. Versão mais recente: 0.6.0.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#2563eb">
   <meta property="og:title" content="Novidades do Pylot.One">
-  <meta property="og:description" content="Versão 0.5.0: O app no navegador e a CLI própria.">
+  <meta property="og:description" content="Versão 0.6.0: Radar, Fluxos e o consumo à vista.">
   <link rel="icon" href="simbolo.svg" type="image/svg+xml">
   <link rel="preload" href="fontes/chakra-700.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="estilo.css">
   <script>try{var t=localStorage.getItem("nv-tema");if(t==="claro"||t==="escuro")document.documentElement.dataset.tema=t;}catch(e){}</script>
 </head>
-<body data-ultima="0.5.0">
+<body data-ultima="0.6.0">
   <a class="nv-pular" href="#conteudo">Pular para as versões</a>
   <header class="nv-topo">
     <div class="nv-topo-dentro">
@@ -41,15 +41,15 @@
         <h1 id="nv-heroi-titulo">Tudo o que mudou,<br><span>versão a versão.</span></h1>
         <p class="nv-heroi-texto">Telas novas, melhorias, correções e segurança: o registro completo da evolução do Pylot.One, da fundação até hoje.</p>
         <dl class="nv-numeros">
-          <div><dt>versões</dt><dd>26</dd></div>
-          <div><dt>mudanças registradas</dt><dd>167</dd></div>
-          <div><dt>telas novas</dt><dd>20</dd></div>
+          <div><dt>versões</dt><dd>27</dd></div>
+          <div><dt>mudanças registradas</dt><dd>181</dd></div>
+          <div><dt>telas novas</dt><dd>23</dd></div>
         </dl>
-        <a class="nv-cartao-ultima" href="#v0.5.0">
+        <a class="nv-cartao-ultima" href="#v0.6.0">
           <span class="nv-cartao-rotulo">Mais recente</span>
-          <span class="nv-cartao-versao">v0.5.0</span>
-          <span class="nv-cartao-titulo">O app no navegador e a CLI própria</span>
-          <span class="nv-cartao-data">7 de dezembro de 2026</span>
+          <span class="nv-cartao-versao">v0.6.0</span>
+          <span class="nv-cartao-titulo">Radar, Fluxos e o consumo à vista</span>
+          <span class="nv-cartao-data">14 de dezembro de 2026</span>
           <span class="nv-cartao-seta" aria-hidden="true">→</span>
         </a>
       </div>
@@ -88,6 +88,7 @@
       <aside class="nv-indice" aria-label="Versões">
         <p class="nv-indice-rotulo">Versões</p>
         <ol>
+            <li><a href="#v0.6.0" data-alvo="v0.6.0"><span class="nv-indice-versao">v0.6.0</span><span class="nv-indice-titulo">Radar, Fluxos e o consumo à vista</span></a></li>
             <li><a href="#v0.5.0" data-alvo="v0.5.0"><span class="nv-indice-versao">v0.5.0</span><span class="nv-indice-titulo">O app no navegador e a CLI própria</span></a></li>
             <li><a href="#v0.4.0" data-alvo="v0.4.0"><span class="nv-indice-versao">v0.4.0</span><span class="nv-indice-titulo">Qualidade do código e novos layouts</span></a></li>
             <li><a href="#v0.3.0" data-alvo="v0.3.0"><span class="nv-indice-versao">v0.3.0</span><span class="nv-indice-titulo">Pylot.One no celular</span></a></li>
@@ -117,12 +118,122 @@
         </ol>
       </aside>
       <div class="nv-linha">
+      <section class="nv-versao" id="v0.6.0" data-versao="0.6.0" aria-labelledby="v0.6.0-titulo">
+        <div class="nv-marco" aria-hidden="true"><span></span></div>
+        <header class="nv-versao-cabecalho">
+          <div class="nv-versao-meta">
+            <a class="nv-numero" href="#v0.6.0">v0.6.0</a>
+            <span class="nv-etiqueta nv-etiqueta-ultima">Mais recente</span>
+            <span class="nv-etiqueta nv-etiqueta-instalada" hidden>Sua versão</span>
+            <time datetime="2026-12-14">14 de dezembro de 2026</time>
+          </div>
+          <h2 id="v0.6.0-titulo">Radar, Fluxos e o consumo à vista</h2>
+          <p class="nv-resumo">Acompanhe o trabalho inteiro no Radar, veja para onde vão os tokens e escolha quanto cada tarefa carrega, troque de conta quando a cota acabar e monte fluxos de bots com GitHub.</p>
+          
+          <p class="nv-contagem">3 telas novas · 5 novidades · 4 melhorias · 1 correção · 1 de segurança</p>
+        </header>
+        <figure class="nv-video">
+          <video controls preload="none" playsinline poster="videos/v0.6.0.jpg" aria-label="Tour da 0.6.0: Radar, Fluxos e consumo">
+            <source src="videos/v0.6.0.mp4" type="video/mp4">
+            <track kind="captions" src="videos/v0.6.0.vtt" srclang="pt-BR" label="Português" default>
+          </video>
+          <figcaption><span class="nv-video-rotulo">Vídeo</span>Tour da 0.6.0: Radar, Fluxos e consumo<span class="nv-video-duracao">1:17</span></figcaption>
+        </figure>
+        <div class="nv-destaques">
+          <article class="nv-destaque" data-tipo="tela">
+            <div class="nv-destaque-topo"><span class="nv-selo" data-tipo="tela">Tela nova</span><span class="nv-area">Terminais</span></div>
+            <h4>Radar: o trabalho inteiro numa tela</h4>
+            <p>O Radar é o terceiro modo dos Terminais, ao lado da grade e do Canvas. Ele mostra as tarefas, os agentes em volta do orquestrador, o que está esperando a sua decisão e a conversa na mesma tela. Sem orquestrador aberto, basta escrever: o app abre um com a sua mensagem. Atalho: ⌘⇧X no Mac e Ctrl+Shift+X no Windows.</p>
+          </article>
+          <article class="nv-destaque" data-tipo="tela">
+            <div class="nv-destaque-topo"><span class="nv-selo" data-tipo="tela">Tela nova</span><span class="nv-area">Fluxos</span></div>
+            <h4>Fluxos de bots com GitHub (experimental)</h4>
+            <p>Desenhe o caminho de uma issue ou de um pull request: gatilho, bot, condição, aprovação e ação no GitHub. Há modelos prontos de engenharia, atendimento e governança, e a falha de um passo pode ser resolvida num terminal com um clique. Nesta versão, os passos de bot só rodam com bots Codex em Mac com Apple Silicon.</p>
+          </article>
+          <article class="nv-destaque" data-tipo="tela">
+            <div class="nv-destaque-topo"><span class="nv-selo" data-tipo="tela">Tela nova</span><span class="nv-area">Consumo</span></div>
+            <h4>Veja para onde vão os seus tokens</h4>
+            <p>O botão Tokens, ao lado do Mapa, mostra o consumo do projeto: um mapa do seu harness por CLI, o gasto por dia e o contexto ao longo das sessões. A análise só roda quando você clica em Analisar, usa o Claude Code e conta na sua cota.</p>
+          </article>
+          <article class="nv-destaque" data-tipo="novo">
+            <div class="nv-destaque-topo"><span class="nv-selo" data-tipo="novo">Novo</span><span class="nv-area">Consumo</span></div>
+            <h4>Escolha quanto cada tarefa carrega</h4>
+            <p>Quatro níveis de consumo, separados do ritmo: Mínimo, Econômico, Equilibrado e Pleno. O Econômico mantém os seus MCPs, skills e a busca na web; só o Mínimo desliga o ambiente. O padrão continua Pleno.</p>
+          </article>
+          <article class="nv-destaque" data-tipo="novo">
+            <div class="nv-destaque-topo"><span class="nv-selo" data-tipo="novo">Novo</span><span class="nv-area">Contas e cotas</span></div>
+            <h4>Cotas e várias contas sem sair do app</h4>
+            <p>O rodapé e o menu de uso mostram a cota de cada CLI e quando ela reinicia. Cadastre mais de uma conta, troque com um clique e decida o que acontece com as sessões abertas. A troca automática quando o limite estoura é Beta e vem desligada.</p>
+          </article>
+          <article class="nv-destaque" data-tipo="novo">
+            <div class="nv-destaque-topo"><span class="nv-selo" data-tipo="novo">Novo</span><span class="nv-area">Suporte</span></div>
+            <h4>Relate um problema de dentro do app</h4>
+            <p>O botão no cabeçalho envia o seu relato para a nossa equipe. Antes de enviar, você vê o print e os registros do app, com dados sensíveis mascarados, e decide se eles vão junto. Precisa estar conectado à sua conta.</p>
+          </article>
+          <article class="nv-destaque" data-tipo="melhoria">
+            <div class="nv-destaque-topo"><span class="nv-selo" data-tipo="melhoria">Melhoria</span><span class="nv-area">Conhecimento</span></div>
+            <h4>O grafo virou um cérebro</h4>
+            <p>O Conhecimento ganhou um grafo em forma de cérebro e três colunas: filtros, grafo e uma conversa para buscar o que o app sabe sobre o projeto.</p>
+          </article>
+        </div>
+        <ul class="nv-itens">
+          <li class="nv-item" data-tipo="novo">
+            <span class="nv-selo" data-tipo="novo">Novo</span>
+            <div class="nv-item-corpo">
+              <h4>Muse Code nos terminais <span class="nv-area">Terminais</span></h4>
+              <p>O Muse Code entra no catálogo de CLIs, com cota, conversa em modo chat e a opção de coordenar o trabalho como orquestrador.</p>
+            </div>
+          </li>
+          <li class="nv-item" data-tipo="novo">
+            <span class="nv-selo" data-tipo="novo">Novo</span>
+            <div class="nv-item-corpo">
+              <h4>Quanto custou a última tarefa <span class="nv-area">Terminais</span></h4>
+              <p>No Claude Code, no Codex e na Antigravity, o medidor do painel mostra os tokens da última tarefa e uma nota de aproveitamento do contexto.</p>
+            </div>
+          </li>
+          <li class="nv-item" data-tipo="melhoria">
+            <span class="nv-selo" data-tipo="melhoria">Melhoria</span>
+            <div class="nv-item-corpo">
+              <h4>Ritmo, consumo e modo em um clique <span class="nv-area">Terminais</span></h4>
+              <p>Os botões do topo viraram três seletores compactos, cada um com a explicação de todas as opções.</p>
+            </div>
+          </li>
+          <li class="nv-item" data-tipo="melhoria">
+            <span class="nv-selo" data-tipo="melhoria">Melhoria</span>
+            <div class="nv-item-corpo">
+              <h4>Orquestrador e agentes perguntam menos <span class="nv-area">Terminais</span></h4>
+              <p>Com o nível Total confirmado, o projeto passa a ser Autônomo: a dúvida de um agente vai ao orquestrador, em vez de ficar parada no terminal esperando o seu clique.</p>
+            </div>
+          </li>
+          <li class="nv-item" data-tipo="melhoria">
+            <span class="nv-selo" data-tipo="melhoria">Melhoria</span>
+            <div class="nv-item-corpo">
+              <h4>Segurança e LGPD analisadas no seu computador <span class="nv-area">Qualidade</span></h4>
+              <p>A auditoria de Segurança e LGPD do mapa de qualidade agora roda localmente, em segundos e sem precisar de nenhuma CLI. Cada pedido de correção abre um terminal próprio, sem interromper o que já está em andamento.</p>
+            </div>
+          </li>
+          <li class="nv-item" data-tipo="seguranca">
+            <span class="nv-selo" data-tipo="seguranca">Segurança</span>
+            <div class="nv-item-corpo">
+              <h4>Nada é apagado sem você confirmar <span class="nv-area">Geral</span></h4>
+              <p>Apagar uma conversa, uma chave ou um acesso agora pede confirmação, com Cancelar em foco.</p>
+            </div>
+          </li>
+          <li class="nv-item" data-tipo="correcao">
+            <span class="nv-selo" data-tipo="correcao">Correção</span>
+            <div class="nv-item-corpo">
+              <h4>Enviar, teclado e janelas pequenas <span class="nv-area">Geral</span></h4>
+              <p>O botão de ajuda não cobre mais o Enviar, os diálogos seguram o foco do teclado, o terminal no celular não perde mais teclas e várias telas se ajustam melhor a janelas estreitas.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
       <section class="nv-versao" id="v0.5.0" data-versao="0.5.0" aria-labelledby="v0.5.0-titulo">
         <div class="nv-marco" aria-hidden="true"><span></span></div>
         <header class="nv-versao-cabecalho">
           <div class="nv-versao-meta">
             <a class="nv-numero" href="#v0.5.0">v0.5.0</a>
-            <span class="nv-etiqueta nv-etiqueta-ultima">Mais recente</span>
+            
             <span class="nv-etiqueta nv-etiqueta-instalada" hidden>Sua versão</span>
             <time datetime="2026-12-07">7 de dezembro de 2026</time>
           </div>

@@ -1,0 +1,101 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.140
+Chegou a versão 0.6 do Pylot.One.
+
+2
+00:00:03.190 --> 00:00:05.760
+O tema desta versão: você enxerga o trabalho inteiro,
+
+3
+00:00:05.810 --> 00:00:07.082
+e quanto ele está custando.
+
+4
+00:00:09.282 --> 00:00:11.078
+Nos Terminais, abra o Radar.
+
+5
+00:00:11.128 --> 00:00:13.817
+No centro fica o orquestrador, com os agentes em volta.
+
+6
+00:00:13.867 --> 00:00:15.232
+De um lado, as tarefas.
+
+7
+00:00:15.282 --> 00:00:16.483
+Do outro, a conversa.
+
+8
+00:00:17.583 --> 00:00:19.217
+Escreva o que você quer.
+
+9
+00:00:19.267 --> 00:00:22.282
+Sem orquestrador aberto, o app abre um com a sua mensagem,
+
+10
+00:00:22.332 --> 00:00:25.201
+e o que precisar da sua decisão aparece na mesma tela.
+
+11
+00:00:27.101 --> 00:00:28.835
+No topo, escolha o consumo:
+
+12
+00:00:28.885 --> 00:00:31.399
+Mínimo, Econômico, Equilibrado ou Pleno.
+
+13
+00:00:31.449 --> 00:00:32.889
+Cada opção explica o que muda.
+
+14
+00:00:34.589 --> 00:00:37.190
+E o botão Tokens mostra para onde eles vão:
+
+15
+00:00:37.240 --> 00:00:41.047
+um mapa do projeto, o gasto por dia e o contexto de cada sessão.
+
+16
+00:00:43.147 --> 00:00:45.343
+Em Fluxos, desenhe o caminho de uma issue:
+
+17
+00:00:45.393 --> 00:00:48.020
+gatilho, bot, aprovação e pull request.
+
+18
+00:00:48.070 --> 00:00:49.405
+Comece por um modelo pronto.
+
+19
+00:00:49.455 --> 00:00:52.876
+É experimental: os bots rodam com Codex, em Mac com Apple Silicon.
+
+20
+00:00:54.876 --> 00:00:56.683
+O Conhecimento virou um cérebro.
+
+21
+00:00:56.733 --> 00:00:59.345
+Filtre de um lado, e pergunte sobre o projeto do outro.
+
+22
+00:01:01.545 --> 00:01:04.379
+E tem mais: várias contas com troca em um clique,
+
+23
+00:01:04.429 --> 00:01:08.499
+as cotas no rodapé, o Muse Code nos terminais e um botão para relatar problema
+
+24
+00:01:08.549 --> 00:01:09.451
+direto do app.
+
+25
+00:01:11.151 --> 00:01:13.589
+Atualize pelo app e veja o Radar em ação.
