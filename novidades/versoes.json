@@ -2,6 +2,66 @@
   "esquema": 1,
   "versoes": [
     {
+      "versao": "0.6.1",
+      "data": "2026-12-14",
+      "titulo": "Links na conversa e Radar mais leve",
+      "resumo": "Escolha onde abrir os links das respostas e acompanhe tarefas com menos efeitos visuais em computadores com poucos recursos. Os bots também ganharam precisão ao navegar em quadros com várias colunas.",
+      "video": { "arquivo": "videos/v0.6.1.mp4", "capa": "videos/v0.6.1.jpg", "legendas": "videos/v0.6.1.vtt", "titulo": "O que mudou na 0.6.1", "duracao": "0:58" },
+      "itens": [
+        {
+          "tipo": "melhoria",
+          "area": "Terminais",
+          "titulo": "Escolha onde abrir cada link",
+          "texto": "Clique em um link na Conversa ou no Radar para escolher entre o navegador interno e o do sistema. No terminal, o menu continua aberto mesmo quando chegam novas linhas.",
+          "destaque": true
+        },
+        {
+          "tipo": "desempenho",
+          "area": "Radar",
+          "titulo": "Menos efeitos em computadores com poucos recursos",
+          "texto": "O Radar reduz as animações automaticamente e adia a renderização de tarefas distantes da área visível em históricos longos.",
+          "destaque": true
+        },
+        {
+          "tipo": "correcao",
+          "area": "Computador do bot",
+          "titulo": "Rolagem na coluna certa",
+          "texto": "Em quadros como os de CRM, o bot consegue rolar uma coluna de cada vez e mudar de direção. Se uma janela cobrir o cartão procurado, o bot evita clicar nela por engano.",
+          "destaque": true
+        },
+        {
+          "tipo": "correcao",
+          "area": "Bots",
+          "titulo": "Aviso quando o projeto está em Off",
+          "texto": "A conversa identifica o projeto que bloqueou o pedido. Escolha outro ritmo nesse projeto e tente de novo."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Bots",
+          "titulo": "Instruções também na delegação",
+          "texto": "O bot recebe orientação para aplicar as suas instruções e as skills do pedido antes de responder e repassar os passos relevantes ao agente."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Fluxos",
+          "titulo": "Blocos novos à vista",
+          "texto": "Ao conectar um bloco perto da borda, o quadro se desloca para mostrar o bloco sem mudar o zoom."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Portas",
+          "titulo": "Falha de consulta identificada",
+          "texto": "Se a consulta falhar, o painel avisa e permite tentar de novo. No Windows, a identificação dos serviços também reconhece estados de escuta traduzidos."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Terminais",
+          "titulo": "Status do Antigravity",
+          "texto": "Corrigimos a montagem do comando que envia o status local do Antigravity e podia gerar erros do curl no terminal."
+        }
+      ]
+    },
+    {
       "versao": "0.6.0",
       "data": "2026-12-14",
       "titulo": "Radar, Fluxos e o consumo à vista",

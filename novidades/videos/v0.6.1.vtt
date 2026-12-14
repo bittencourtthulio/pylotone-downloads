@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:04.141
+Chegou a versão 0.6.1 do Pylot.One.
+
+2
+00:00:04.191 --> 00:00:05.975
+Vamos abrir o Radar pra ver o que mudou.
+
+3
+00:00:07.575 --> 00:00:10.510
+Aqui você acompanha os agentes e as tarefas do projeto.
+
+4
+00:00:10.560 --> 00:00:14.382
+Em computadores com menos recursos, o Radar reduz os efeitos automaticamente.
+
+5
+00:00:14.432 --> 00:00:17.498
+E se o histórico estiver longo, a prioridade é mostrar as tarefas que estão
+
+6
+00:00:17.548 --> 00:00:18.348
+na tela.
+
+7
+00:00:19.535 --> 00:00:21.030
+Olha o link que o agente mandou.
+
+8
+00:00:21.080 --> 00:00:23.311
+Quando eu clico, posso abrir a página aqui mesmo,
+
+9
+00:00:23.361 --> 00:00:26.225
+no navegador interno, ou usar o navegador do sistema.
+
+10
+00:00:26.275 --> 00:00:28.402
+Na Conversa, funciona do mesmo jeito.
+
+11
+00:00:28.452 --> 00:00:31.763
+E no terminal o menu fica aberto mesmo quando chegam novas linhas.
+
+12
+00:00:33.163 --> 00:00:36.588
+Pra quem usa o computador do bot, ficou mais fácil trabalhar com quadros
+
+13
+00:00:36.638 --> 00:00:40.668
+de vendas. O bot consegue rolar só a coluna que você pediu e passar pra
+
+14
+00:00:40.718 --> 00:00:43.066
+próxima, sem perder a posição da anterior.
+
+15
+00:00:44.566 --> 00:00:48.453
+Se o projeto estiver em modo Off, a conversa mostra qual projeto precisa
+
+16
+00:00:48.503 --> 00:00:51.321
+de atenção. É só trocar o ritmo e tentar de novo.
+
+17
+00:00:52.721 --> 00:00:55.676
+Atualize pelo aplicativo e confira as novidades no seu projeto.
