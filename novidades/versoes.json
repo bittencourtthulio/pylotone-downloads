@@ -2,6 +2,67 @@
   "esquema": 1,
   "versoes": [
     {
+      "versao": "0.6.4",
+      "data": "2026-12-14",
+      "titulo": "Ache o arquivo, abra outra janela e veja a sessão",
+      "resumo": "Busca de arquivos com ⌘P, projetos e bots em outra janela, diagnóstico de tokens da sessão e fluxos que rodam no horário sem GitHub.",
+      "video": {
+        "arquivo": "videos/v0.6.4.mp4",
+        "capa": "videos/v0.6.4.jpg",
+        "legendas": "videos/v0.6.4.vtt",
+        "titulo": "O que mudou na 0.6.4",
+        "duracao": "0:47"
+      },
+      "itens": [
+        {
+          "tipo": "novo",
+          "area": "Terminais",
+          "titulo": "Abra um arquivo com ⌘P",
+          "texto": "Aperte ⌘P no Mac ou Ctrl+P no Windows, digite parte do nome ou do caminho e o arquivo abre na aba de sempre. No Windows, com o foco num terminal, a tecla continua indo para o shell. Arquivos ignorados pelo git abrem pelo Explorer.",
+          "destaque": true
+        },
+        {
+          "tipo": "novo",
+          "area": "Janelas",
+          "titulo": "Projeto ou bot em outra janela",
+          "texto": "No menu do cartão do projeto ou do bot, escolha Abrir em nova janela e acompanhe os dois lado a lado.",
+          "destaque": true
+        },
+        {
+          "tipo": "novo",
+          "area": "Terminais",
+          "titulo": "Diagnóstico da sessão",
+          "texto": "A barra Sessão estima o aproveitamento pela releitura de contexto na conversa inteira. Clique para ver o diagnóstico e escolher sugestões. Aplicar em nova sessão salva o plano e abre outra aba para fazer as mudanças, o que também gasta tokens. A estimativa não mede a qualidade da resposta.",
+          "destaque": true
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Bots",
+          "titulo": "Tabelas legíveis no Telegram",
+          "texto": "Tabelas estreitas chegam alinhadas. As largas viram um bloco por linha, com o nome de cada coluna."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Fluxos",
+          "titulo": "Fluxo no horário, sem GitHub",
+          "texto": "Antes, um fluxo de Agenda sem issues não executava quando chegava a hora. Agora ele roda no horário, com o app aberto, sem consultar o GitHub.",
+          "destaque": true
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Fluxos",
+          "titulo": "Aprovação e aviso no horário",
+          "texto": "Fluxos de horário podem esperar o seu OK e avisar no app ou no Telegram."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Fluxos",
+          "titulo": "Cada gatilho no seu papel",
+          "texto": "Issues e pull requests usam os gatilhos Buscar issues e Buscar PRs. Um fluxo de horário com blocos do GitHub mostra o motivo em vez de rodar. Chamar outro fluxo, Slack e Linear ainda não funcionam no fluxo de horário."
+        }
+      ]
+    },
+    {
       "versao": "0.6.3",
       "data": "2026-12-14",
       "titulo": "Todos os seus fluxos num lugar só",
@@ -25,7 +86,7 @@
           "tipo": "novo",
           "area": "Fluxos",
           "titulo": "Teste um fluxo de Agenda sem GitHub",
-          "texto": "Em um fluxo com gatilho de Agenda e bots que não usam o GitHub, o Executar mostra os bots e os projetos e, depois da sua confirmação, roda as etapas uma vez. A execução automática por Agenda continua dependendo de issues.",
+          "texto": "Em um fluxo com gatilho de Agenda e bots que não usam o GitHub, o Executar mostra os bots e os projetos e, depois da sua confirmação, roda as etapas uma vez. O disparo automático no horário, sem GitHub, chegou na 0.6.4.",
           "destaque": true
         },
         {
