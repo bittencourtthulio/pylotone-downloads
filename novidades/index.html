@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Novidades do Pylot.One</title>
-  <meta name="description" content="Tudo o que mudou no Pylot.One, versão a versão: telas novas, melhorias, correções e segurança. Versão mais recente: 0.6.1.">
+  <meta name="description" content="Tudo o que mudou no Pylot.One, versão a versão: telas novas, melhorias, correções e segurança. Versão mais recente: 0.6.2.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#2563eb">
   <meta property="og:title" content="Novidades do Pylot.One">
-  <meta property="og:description" content="Versão 0.6.1: Links na conversa e Radar mais leve.">
+  <meta property="og:description" content="Versão 0.6.2: Páginas HTML direto da conversa.">
   <link rel="icon" href="simbolo.svg" type="image/svg+xml">
   <link rel="preload" href="fontes/chakra-700.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="estilo.css">
   <script>try{var t=localStorage.getItem("nv-tema");if(t==="claro"||t==="escuro")document.documentElement.dataset.tema=t;}catch(e){}</script>
 </head>
-<body data-ultima="0.6.1">
+<body data-ultima="0.6.2">
   <a class="nv-pular" href="#conteudo">Pular para as versões</a>
   <header class="nv-topo">
     <div class="nv-topo-dentro">
@@ -41,14 +41,14 @@
         <h1 id="nv-heroi-titulo">Tudo o que mudou,<br><span>versão a versão.</span></h1>
         <p class="nv-heroi-texto">Telas novas, melhorias, correções e segurança: o registro completo da evolução do Pylot.One, da fundação até hoje.</p>
         <dl class="nv-numeros">
-          <div><dt>versões</dt><dd>28</dd></div>
-          <div><dt>mudanças registradas</dt><dd>189</dd></div>
+          <div><dt>versões</dt><dd>29</dd></div>
+          <div><dt>mudanças registradas</dt><dd>193</dd></div>
           <div><dt>telas novas</dt><dd>23</dd></div>
         </dl>
-        <a class="nv-cartao-ultima" href="#v0.6.1">
+        <a class="nv-cartao-ultima" href="#v0.6.2">
           <span class="nv-cartao-rotulo">Mais recente</span>
-          <span class="nv-cartao-versao">v0.6.1</span>
-          <span class="nv-cartao-titulo">Links na conversa e Radar mais leve</span>
+          <span class="nv-cartao-versao">v0.6.2</span>
+          <span class="nv-cartao-titulo">Páginas HTML direto da conversa</span>
           <span class="nv-cartao-data">14 de dezembro de 2026</span>
           <span class="nv-cartao-seta" aria-hidden="true">→</span>
         </a>
@@ -88,6 +88,7 @@
       <aside class="nv-indice" aria-label="Versões">
         <p class="nv-indice-rotulo">Versões</p>
         <ol>
+            <li><a href="#v0.6.2" data-alvo="v0.6.2"><span class="nv-indice-versao">v0.6.2</span><span class="nv-indice-titulo">Páginas HTML direto da conversa</span></a></li>
             <li><a href="#v0.6.1" data-alvo="v0.6.1"><span class="nv-indice-versao">v0.6.1</span><span class="nv-indice-titulo">Links na conversa e Radar mais leve</span></a></li>
             <li><a href="#v0.6.0" data-alvo="v0.6.0"><span class="nv-indice-versao">v0.6.0</span><span class="nv-indice-titulo">Radar, Fluxos e o consumo à vista</span></a></li>
             <li><a href="#v0.5.0" data-alvo="v0.5.0"><span class="nv-indice-versao">v0.5.0</span><span class="nv-indice-titulo">O app no navegador e a CLI própria</span></a></li>
@@ -119,12 +120,62 @@
         </ol>
       </aside>
       <div class="nv-linha">
+      <section class="nv-versao" id="v0.6.2" data-versao="0.6.2" aria-labelledby="v0.6.2-titulo">
+        <div class="nv-marco" aria-hidden="true"><span></span></div>
+        <header class="nv-versao-cabecalho">
+          <div class="nv-versao-meta">
+            <a class="nv-numero" href="#v0.6.2">v0.6.2</a>
+            <span class="nv-etiqueta nv-etiqueta-ultima">Mais recente</span>
+            <span class="nv-etiqueta nv-etiqueta-instalada" hidden>Sua versão</span>
+            <time datetime="2026-12-14">14 de dezembro de 2026</time>
+          </div>
+          <h2 id="v0.6.2-titulo">Páginas HTML direto da conversa</h2>
+          <p class="nv-resumo">Abra uma prévia do projeto a partir da resposta da CLI, confira as novidades em uma janela mais compacta e veja as correções para Windows e OpenCode.</p>
+          
+          <p class="nv-contagem">2 melhorias · 2 correções</p>
+        </header>
+        <figure class="nv-video">
+          <video controls preload="none" playsinline poster="videos/v0.6.2.jpg" aria-label="O que mudou na 0.6.2">
+            <source src="videos/v0.6.2.mp4" type="video/mp4">
+            <track kind="captions" src="videos/v0.6.2.vtt" srclang="pt-BR" label="Português" default>
+          </video>
+          <figcaption><span class="nv-video-rotulo">Vídeo</span>O que mudou na 0.6.2<span class="nv-video-duracao">1:01</span></figcaption>
+        </figure>
+        <div class="nv-destaques">
+          <article class="nv-destaque" data-tipo="melhoria">
+            <div class="nv-destaque-topo"><span class="nv-selo" data-tipo="melhoria">Melhoria</span><span class="nv-area">Terminais</span></div>
+            <h4>Abra o HTML do projeto com um clique</h4>
+            <p>Clique no caminho de uma página HTML na Conversa ou no terminal e escolha entre o navegador interno e o do sistema.</p>
+          </article>
+          <article class="nv-destaque" data-tipo="melhoria">
+            <div class="nv-destaque-topo"><span class="nv-selo" data-tipo="melhoria">Melhoria</span><span class="nv-area">Atualizações</span></div>
+            <h4>Leia as novidades sem perder os botões de vista</h4>
+            <p>A janela mostra as versões instalada e disponível, o canal e o tamanho do download. Role as notas enquanto os botões continuam à vista.</p>
+          </article>
+        </div>
+        <ul class="nv-itens">
+          <li class="nv-item" data-tipo="correcao">
+            <span class="nv-selo" data-tipo="correcao">Correção</span>
+            <div class="nv-item-corpo">
+              <h4>Inicialização no Windows <span class="nv-area">CLI própria</span></h4>
+              <p>Corrigimos a abertura de ferramentas instaladas pelo npm no Windows. Se a ferramenta não iniciar, a mensagem indica o que conferir.</p>
+            </div>
+          </li>
+          <li class="nv-item" data-tipo="correcao">
+            <span class="nv-selo" data-tipo="correcao">Correção</span>
+            <div class="nv-item-corpo">
+              <h4>Respostas do OpenCode <span class="nv-area">CLI própria</span></h4>
+              <p>Corrigimos uma falha que podia deixar a resposta em branco quando o OpenCode enviava o texto em partes.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
       <section class="nv-versao" id="v0.6.1" data-versao="0.6.1" aria-labelledby="v0.6.1-titulo">
         <div class="nv-marco" aria-hidden="true"><span></span></div>
         <header class="nv-versao-cabecalho">
           <div class="nv-versao-meta">
             <a class="nv-numero" href="#v0.6.1">v0.6.1</a>
-            <span class="nv-etiqueta nv-etiqueta-ultima">Mais recente</span>
+            
             <span class="nv-etiqueta nv-etiqueta-instalada" hidden>Sua versão</span>
             <time datetime="2026-12-14">14 de dezembro de 2026</time>
           </div>

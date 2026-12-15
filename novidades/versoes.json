@@ -2,6 +2,41 @@
   "esquema": 1,
   "versoes": [
     {
+      "versao": "0.6.2",
+      "data": "2026-12-14",
+      "titulo": "Páginas HTML direto da conversa",
+      "resumo": "Abra uma prévia do projeto a partir da resposta da CLI, confira as novidades em uma janela mais compacta e veja as correções para Windows e OpenCode.",
+      "video": {"arquivo": "videos/v0.6.2.mp4", "capa": "videos/v0.6.2.jpg", "legendas": "videos/v0.6.2.vtt", "titulo": "O que mudou na 0.6.2", "duracao": "1:01"},
+      "itens": [
+        {
+          "tipo": "melhoria",
+          "area": "Terminais",
+          "titulo": "Abra o HTML do projeto com um clique",
+          "texto": "Clique no caminho de uma página HTML na Conversa ou no terminal e escolha entre o navegador interno e o do sistema.",
+          "destaque": true
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Atualizações",
+          "titulo": "Leia as novidades sem perder os botões de vista",
+          "texto": "A janela mostra as versões instalada e disponível, o canal e o tamanho do download. Role as notas enquanto os botões continuam à vista.",
+          "destaque": true
+        },
+        {
+          "tipo": "correcao",
+          "area": "CLI própria",
+          "titulo": "Inicialização no Windows",
+          "texto": "Corrigimos a abertura de ferramentas instaladas pelo npm no Windows. Se a ferramenta não iniciar, a mensagem indica o que conferir."
+        },
+        {
+          "tipo": "correcao",
+          "area": "CLI própria",
+          "titulo": "Respostas do OpenCode",
+          "texto": "Corrigimos uma falha que podia deixar a resposta em branco quando o OpenCode enviava o texto em partes."
+        }
+      ]
+    },
+    {
       "versao": "0.6.1",
       "data": "2026-12-14",
       "titulo": "Links na conversa e Radar mais leve",
