@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:04.630
+Você tem fluxos de bots em mais de um projeto e precisa trocar de projeto
+
+2
+00:00:04.680 --> 00:00:08.830
+para achar cada um? Olha o que mudou na versão 0.6.3
+
+3
+00:00:08.880 --> 00:00:09.920
+do Pylot.One.
+
+4
+00:00:11.470 --> 00:00:15.133
+A tela de Fluxos agora mostra os fluxos de todos os projetos,
+
+5
+00:00:15.183 --> 00:00:16.896
+e cada um diz de onde é.
+
+6
+00:00:16.946 --> 00:00:19.972
+Eu posso filtrar por projeto ou buscar pelo nome.
+
+7
+00:00:20.022 --> 00:00:23.103
+Quando eu abro um fluxo, o app já muda para o projeto dele.
+
+8
+00:00:24.653 --> 00:00:28.863
+Este fluxo começa por uma Agenda, e os bots dele não usam o GitHub.
+
+9
+00:00:28.913 --> 00:00:33.264
+Eu clico em Executar, e o app mostra quais bots vão rodar e em que projetos.
+
+10
+00:00:33.314 --> 00:00:36.588
+Confirmo, e as etapas rodam uma vez, até o aviso no app.
+
+11
+00:00:38.288 --> 00:00:40.269
+Antes, esse clique terminava em erro.
+
+12
+00:00:40.319 --> 00:00:44.054
+E um detalhe: a execução automática por Agenda ainda depende de issues.
+
+13
+00:00:44.104 --> 00:00:45.804
+Este é um teste que você mesmo dispara.
+
+14
+00:00:47.204 --> 00:00:51.185
+Atualize o Pylot.One pelo aplicativo e teste o seu fluxo antes de contar
+
+15
+00:00:51.235 --> 00:00:52.035
+com ele.

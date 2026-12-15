@@ -2,6 +2,41 @@
   "esquema": 1,
   "versoes": [
     {
+      "versao": "0.6.3",
+      "data": "2026-12-14",
+      "titulo": "Todos os seus fluxos num lugar só",
+      "resumo": "Veja e filtre os fluxos de todos os projetos na mesma tela, e teste uma rotina de Agenda com os seus bots antes de contar com ela.",
+      "video": {
+        "arquivo": "videos/v0.6.3.mp4",
+        "capa": "videos/v0.6.3.jpg",
+        "legendas": "videos/v0.6.3.vtt",
+        "titulo": "O que mudou na 0.6.3",
+        "duracao": "0:54"
+      },
+      "itens": [
+        {
+          "tipo": "melhoria",
+          "area": "Fluxos",
+          "titulo": "Fluxos de todos os projetos",
+          "texto": "A lista mostra os fluxos de todos os projetos cadastrados. Busque por nome, projeto ou repositório, ou filtre por projeto. Ao abrir um fluxo, o app muda para o projeto dele.",
+          "destaque": true
+        },
+        {
+          "tipo": "novo",
+          "area": "Fluxos",
+          "titulo": "Teste um fluxo de Agenda sem GitHub",
+          "texto": "Em um fluxo com gatilho de Agenda e bots que não usam o GitHub, o Executar mostra os bots e os projetos e, depois da sua confirmação, roda as etapas uma vez. A execução automática por Agenda continua dependendo de issues.",
+          "destaque": true
+        },
+        {
+          "tipo": "correcao",
+          "area": "Fluxos",
+          "titulo": "Executar sem repositório",
+          "texto": "Corrigimos o erro de busca de issues ao executar um fluxo de Agenda sem repositório do GitHub."
+        }
+      ]
+    },
+    {
       "versao": "0.6.2",
       "data": "2026-12-14",
       "titulo": "Páginas HTML direto da conversa",
