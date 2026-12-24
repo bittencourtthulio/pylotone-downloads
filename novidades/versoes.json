@@ -2,6 +2,103 @@
   "esquema": 1,
   "versoes": [
     {
+      "versao": "0.6.5",
+      "data": "2026-12-24",
+      "titulo": "Entenda a entrega e continue em outra conta",
+      "resumo": "Página que explica o que mudou, painel do app dentro do Claude Code, troca de conta com resumo da conversa e menos memória parada.",
+      "video": {
+        "arquivo": "videos/v0.6.5.mp4",
+        "capa": "videos/v0.6.5.jpg",
+        "legendas": "videos/v0.6.5.vtt",
+        "titulo": "O que mudou na 0.6.5",
+        "duracao": "1:13"
+      },
+      "itens": [
+        {
+          "tipo": "novo",
+          "area": "Orquestração",
+          "titulo": "A entrega explicada passo a passo",
+          "texto": "Quando o trabalho muda telas ou fluxos, o orquestrador pode montar uma página que mostra o que mudou, com antes e depois, arquivos, verificações e pendências. Ela fica na pasta do projeto e abre sem internet. Não aparece no ritmo Ultra nem nos consumos Mínimo e Econômico.",
+          "destaque": true
+        },
+        {
+          "tipo": "novo",
+          "area": "Claude Code",
+          "titulo": "Painel dentro do Claude Code",
+          "texto": "Digite /pylot no terminal do Claude para ver a tarefa atual, o contexto usado, o custo estimado, a validade do cache e as cotas. O botão Chamar revisor pede uma revisão das mudanças e, só então, gasta tokens. Requer o Claude Code 2.1.354 ou mais novo.",
+          "destaque": true
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Contas",
+          "titulo": "Troque de conta sem perder o fio",
+          "texto": "No painel livre do Claude, a conta nova abre uma conversa com as últimas mensagens da anterior. Se preferir a conversa completa, escolha Retomar inteira nas opções de contas; a outra conta pode recusar.",
+          "destaque": true
+        },
+        {
+          "tipo": "desempenho",
+          "area": "Aplicativo",
+          "titulo": "Memória devolvida quando sobra",
+          "texto": "O app solta índices parados e o modelo de ditado ocioso quando passa do limite ou fica sem foco por 5 minutos. O rodapé avisa e mostra quanto foi liberado. Terminais, agentes e telas continuam abertos.",
+          "destaque": true
+        },
+        {
+          "tipo": "novo",
+          "area": "Landing pages",
+          "titulo": "Produto em 3D na abertura",
+          "texto": "As páginas podem abrir com uma caixa, lata, cartão ou livro em 3D com o nome do produto. Gire arrastando ou com as setas do teclado."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Custos",
+          "titulo": "Preços dos modelos Claude 5",
+          "texto": "O custo estimado passa a reconhecer os modelos Claude 5 e os Opus 4.6 a 4.8."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Fluxos",
+          "titulo": "Horário mantido depois da suspensão",
+          "texto": "Se o computador acorda por instantes, o fluxo de horário espera a retomada se firmar antes de começar. O histórico mostra o motivo quando um bloco falha ou passa do prazo."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Terminais",
+          "titulo": "Clique no título de uma página HTML",
+          "texto": "Quando a ferramenta mostra só o título sublinhado, o clique no terminal encontra a página na conversa e abre o menu. Caminhos com espaços também funcionam."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Claude Code",
+          "titulo": "Turno interrompido não fica trabalhando",
+          "texto": "Ao interromper o Claude com Esc, o painel deixa de aparecer como trabalhando. Requer o Claude Code 2.1.335 ou mais novo."
+        },
+        {
+          "tipo": "novo",
+          "area": "Bots",
+          "titulo": "Histórico de conversas do bot",
+          "texto": "Cada \"Nova conversa\" guarda a anterior. O botão de relógio lista todas, com busca, e abre as encerradas para leitura."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Antigravity",
+          "titulo": "Fim do \"Statusline Error\" na conversa",
+          "texto": "Com o computador muito ocupado, a Antigravity enchia a conversa de avisos de erro. O app agora acompanha o estado dela de outro jeito, sem esses avisos."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Antigravity",
+          "titulo": "Menos perguntas no Windows",
+          "texto": "No projeto em modo Autônomo, comandos já liberados pelo app, como git status e npm test, e leituras dentro do projeto deixam de pedir confirmação. O que não está na lista continua perguntando."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Terminais",
+          "titulo": "Subagentes fáceis de ler",
+          "texto": "No painel dos subagentes, a resposta aparece em destaque, cada ferramenta ocupa uma linha e os resultados vêm resumidos logo abaixo."
+        }
+      ]
+    },
+    {
       "versao": "0.6.4",
       "data": "2026-12-14",
       "titulo": "Ache o arquivo, abra outra janela e veja a sessão",
@@ -102,7 +199,13 @@
       "data": "2026-12-14",
       "titulo": "Páginas HTML direto da conversa",
       "resumo": "Abra uma prévia do projeto a partir da resposta da CLI, confira as novidades em uma janela mais compacta e veja as correções para Windows e OpenCode.",
-      "video": {"arquivo": "videos/v0.6.2.mp4", "capa": "videos/v0.6.2.jpg", "legendas": "videos/v0.6.2.vtt", "titulo": "O que mudou na 0.6.2", "duracao": "1:01"},
+      "video": {
+        "arquivo": "videos/v0.6.2.mp4",
+        "capa": "videos/v0.6.2.jpg",
+        "legendas": "videos/v0.6.2.vtt",
+        "titulo": "O que mudou na 0.6.2",
+        "duracao": "1:01"
+      },
       "itens": [
         {
           "tipo": "melhoria",
@@ -137,7 +240,13 @@
       "data": "2026-12-14",
       "titulo": "Links na conversa e Radar mais leve",
       "resumo": "Escolha onde abrir os links das respostas e acompanhe tarefas com menos efeitos visuais em computadores com poucos recursos. Os bots também ganharam precisão ao navegar em quadros com várias colunas.",
-      "video": { "arquivo": "videos/v0.6.1.mp4", "capa": "videos/v0.6.1.jpg", "legendas": "videos/v0.6.1.vtt", "titulo": "O que mudou na 0.6.1", "duracao": "0:58" },
+      "video": {
+        "arquivo": "videos/v0.6.1.mp4",
+        "capa": "videos/v0.6.1.jpg",
+        "legendas": "videos/v0.6.1.vtt",
+        "titulo": "O que mudou na 0.6.1",
+        "duracao": "0:58"
+      },
       "itens": [
         {
           "tipo": "melhoria",
@@ -197,7 +306,13 @@
       "data": "2026-12-14",
       "titulo": "Radar, Fluxos e o consumo à vista",
       "resumo": "Acompanhe o trabalho inteiro no Radar, veja para onde vão os tokens e escolha quanto cada tarefa carrega, troque de conta quando a cota acabar e monte fluxos de bots com GitHub.",
-      "video": { "arquivo": "videos/v0.6.0.mp4", "capa": "videos/v0.6.0.jpg", "legendas": "videos/v0.6.0.vtt", "titulo": "Tour da 0.6.0: Radar, Fluxos e consumo", "duracao": "1:17" },
+      "video": {
+        "arquivo": "videos/v0.6.0.mp4",
+        "capa": "videos/v0.6.0.jpg",
+        "legendas": "videos/v0.6.0.vtt",
+        "titulo": "Tour da 0.6.0: Radar, Fluxos e consumo",
+        "duracao": "1:17"
+      },
       "itens": [
         {
           "tipo": "tela",
