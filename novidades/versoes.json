@@ -2,6 +2,236 @@
   "esquema": 1,
   "versoes": [
     {
+      "versao": "0.7.0",
+      "data": "2026-12-29",
+      "titulo": "O app aprende com o seu trabalho",
+      "resumo": "Regras, skills e agentes melhoram entre as tarefas, com limite por dia, relatório e Desfazer. No código, você aprova antes.",
+      "video": {
+        "arquivo": "videos/v0.7.0.mp4",
+        "capa": "videos/v0.7.0.jpg",
+        "legendas": "videos/v0.7.0.vtt",
+        "titulo": "Tour da 0.7.0: o app aprende com você",
+        "duracao": "1:06"
+      },
+      "itens": [
+        {
+          "tipo": "tela",
+          "area": "Indique e Ganhe",
+          "titulo": "Convide amigos e ganhe desconto na renovação",
+          "texto": "Abra Indique e Ganhe no menu para copiar seu link, acompanhar compras e aplicar o desconto. Cada primeira compra confirmada soma créditos. Com 100%, o ano grátis começa quando termina o período já pago. A cobrança volta automaticamente ao fim do ano grátis e o saldo restante fica para a renovação seguinte."
+        },
+        {
+          "tipo": "novo",
+          "area": "Melhoria contínua",
+          "titulo": "O app aprende com cada tarefa",
+          "texto": "Ele percebe o que se repete no seu trabalho e cria ou ajusta regras, skills, agentes e lembretes entre uma tarefa e outra. Vem ligado e usa os tokens da sua conta, com limite por dia. Para escrever as melhorias, precisa de uma destas CLIs em uso no projeto: Claude Code, Codex, OpenCode, Antigravity, Grok, Muse Code ou Z Code.",
+          "destaque": true
+        },
+        {
+          "tipo": "novo",
+          "area": "Melhoria contínua",
+          "titulo": "No seu código, você decide",
+          "texto": "A chave Código vem desligada: o app mostra a mudança e só aplica com a sua aprovação. Se você ligar, ele testa numa cópia do projeto antes de aplicar. Sem teste possível, a mudança continua como sugestão.",
+          "destaque": true
+        },
+        {
+          "tipo": "novo",
+          "area": "Melhoria contínua",
+          "titulo": "Relatório e Desfazer em cada melhoria",
+          "texto": "Veja o que mudou, o motivo, os arquivos, os tokens usados e se ajudou nas tarefas seguintes. Desfazer devolve o que havia antes, e a melhoria desfeita não volta sozinha.",
+          "destaque": true
+        },
+        {
+          "tipo": "novo",
+          "area": "Harness",
+          "titulo": "Raio-X do harness",
+          "texto": "O botão Tokens agora se chama Harness. No mapa, o raio-X aponta regras repetidas ou parecidas, caminhos que não existem mais, skills sem uso e arquivos pesados. Veja o antes e o depois, aprove e desfaça quando quiser. Só essa tela, com o seu clique, pode mudar o CLAUDE.md e o AGENTS.md. A leitura local não gasta tokens; Analisar usa o Claude Code para juntar textos parecidos e achar contradições.",
+          "destaque": true
+        },
+        {
+          "tipo": "novo",
+          "area": "Harness",
+          "titulo": "Saldo e prontidão do projeto",
+          "texto": "A página do harness mostra quantos tokens a melhoria usou e compara as suas tarefas sem e com ela, quando já há tarefas suficientes. Também lista o que atrapalha os agentes, como falta de teste ou arquivo grande demais, com o pedido pronto para copiar."
+        },
+        {
+          "tipo": "seguranca",
+          "area": "Melhoria contínua",
+          "titulo": "Freio automático",
+          "texto": "Se as tarefas passarem a ser refeitas com mais frequência depois das melhorias recentes, o app para a melhoria no projeto. Você escolhe entre voltar ao que funcionava e retomar."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Melhoria contínua",
+          "titulo": "Recursos experimentais ficam por sua conta",
+          "texto": "O que ainda está em prova, como placar de modelos, especialistas, scripts, equipe de agentes e obras no código, vem desligado. Ligue em Recursos experimentais, no menu da melhoria."
+        },
+        {
+          "tipo": "novo",
+          "area": "Melhoria contínua",
+          "titulo": "Ensine com uma frase",
+          "texto": "No menu do rodapé, escreva “use sempre pnpm” e a regra passa a valer no projeto. Pergunte o que ele aprendeu ou peça para esquecer. Também funciona pelo Telegram, com /melhorias, e por voz.",
+          "destaque": true
+        },
+        {
+          "tipo": "novo",
+          "area": "Melhoria contínua",
+          "titulo": "Limite por dia e pausas",
+          "texto": "O limite começa em 60 mil tokens por dia, somando todos os projetos, e você muda no menu do rodapé. O consumo Mínimo e o ritmo Off pausam tudo. Com a conta perto do limite de uso, param as partes que gastam tokens. Com Recursos experimentais ligado, o computador na tomada e sem uso, ele também faz testes e estudos dentro desse limite."
+        },
+        {
+          "tipo": "novo",
+          "area": "Melhoria contínua",
+          "titulo": "Falhas voltam para quem está editando",
+          "texto": "Depois de uma edição, o app pode rodar os testes que o projeto já usa e avisar o agente se algo quebrou. Ele separa o que quebrou agora do que já estava quebrado."
+        },
+        {
+          "tipo": "novo",
+          "area": "Melhoria contínua",
+          "titulo": "Entendi assim",
+          "texto": "Em pedido curto, um cartão mostra o que o agente vai supor enquanto ele já trabalha. Corrija uma linha e a sua resposta vale para os próximos pedidos."
+        },
+        {
+          "tipo": "novo",
+          "area": "Navegador",
+          "titulo": "Apontar na tela",
+          "texto": "No navegador do app, clique em Apontar na tela, escolha um elemento da sua página local e diga o que mudar. O pedido vai ao agente com o elemento certo."
+        },
+        {
+          "tipo": "novo",
+          "area": "Equipe",
+          "titulo": "Lições que seguem com o projeto",
+          "texto": "O que o projeto aprende fica em .expxv/melhorias e acompanha os commits da equipe. Você também pode exportar e importar um arquivo de lições. Scripts e código recebidos só valem depois da sua aprovação neste computador."
+        },
+        {
+          "tipo": "novo",
+          "area": "Consumo",
+          "titulo": "Linha do tempo do mapa",
+          "texto": "No mapa de consumo do projeto, volte no tempo e veja o que mudou depois de cada melhoria."
+        },
+        {
+          "tipo": "seguranca",
+          "area": "Melhoria contínua",
+          "titulo": "O que ela nunca toca",
+          "texto": "A melhoria automática não altera CLAUDE.md, AGENTS.md, configurações das CLIs nem arquivos de ambiente. Não faz commit nem push e não libera permissão sozinha. Para escrever uma melhoria, trechos curtos, com segredos ocultos, vão para a CLI que você já usa. Os terminais de bot ficam de fora."
+        },
+        {
+          "tipo": "novo",
+          "area": "Ajuda",
+          "titulo": "Peça ajuda ao Pio",
+          "texto": "A ajuda agora tem a coruja do app. Peça para abrir uma tela e ele leva você até lá. Também dá para trocar a IA principal e a reserva de cada tipo de tarefa pela conversa: ele mostra a mudança e só aplica com o seu clique."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Radar",
+          "titulo": "Vários orquestradores no Radar",
+          "texto": "Cada orquestrador aberto aparece com as próprias CLIs e agentes em volta. Clique em um deles para trocar a conversa, a lista, os contadores e a cota."
+        },
+        {
+          "tipo": "novo",
+          "area": "Modelos de sistema",
+          "titulo": "Mais 50 modelos de sistema prontos",
+          "texto": "O catálogo passa de 233 para 283 segmentos, como adega, abrigo de animais, aluguel de caçambas e aluguel de carros."
+        },
+        {
+          "tipo": "novo",
+          "area": "Janelas",
+          "titulo": "Nova janela vazia",
+          "texto": "No Mac, use Nova janela vazia no menu Janela ou no ícone do Dock. A barra lateral começa sem projetos e só mostra os que você abrir ali."
+        },
+        {
+          "tipo": "desempenho",
+          "area": "Qualidade do código",
+          "titulo": "Reanálise lê só o que mudou",
+          "texto": "Ao analisar o projeto de novo, o app relia todos os arquivos, mesmo os que não tinham mudado. Agora ele lê só os alterados."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Claude Code",
+          "titulo": "Fim do aviso “hooks module did not load”",
+          "texto": "Com duas instâncias do app abertas, uma podia apagar os arquivos de apoio da outra. Agora cada uma guarda os seus. Reabra os terminais que vieram da versão anterior."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Codex",
+          "titulo": "Codex abre depois de sair e entrar no Mac",
+          "texto": "Depois de um novo login no macOS, os terminais novos podiam fechar ao abrir. Eles agora usam o login atual, e os terminais antigos continuam abertos."
+        },
+        {
+          "tipo": "correcao",
+          "area": "OpenCode",
+          "titulo": "Compatível com o OpenCode 2",
+          "texto": "O app reconhece a versão instalada e abre cada uma do jeito certo, com as ferramentas, as permissões e o estado do painel."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Antigravity",
+          "titulo": "Modelos atuais da Antigravity",
+          "texto": "A CLI trocou o nome de alguns modelos, e agentes de nível médio ou rápido podiam não abrir. O app passa a usar os nomes atuais."
+        },
+        {
+          "tipo": "correcao",
+          "area": "OpenCode",
+          "titulo": "Pedidos de permissão em sequência",
+          "texto": "Com dois pedidos ao mesmo tempo, o painel continua aguardando você até o último ser respondido."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Orquestração",
+          "titulo": "Agentes demorados sem avisos repetidos",
+          "texto": "O orquestrador recebe um aviso por espera, e não um a cada saída, e pode interromper um agente com Esc. O registro de um painel fechado fica guardado por 3 dias."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Terminais",
+          "titulo": "Confirmação ao fechar a aba de uma CLI",
+          "texto": "Fechar pela barra de abas agora pergunta antes de encerrar a CLI. Arquivos, páginas e o terminal do sistema continuam fechando direto."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Terminais",
+          "titulo": "Painel de processo mais claro",
+          "texto": "O título mostra o comando de verdade, sem o texto interno do shell, e a saída vem separada logo abaixo."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Terminais",
+          "titulo": "Arranjo dos painéis preservado",
+          "texto": "Trocar de projeto com um subagente aberto podia perder a última mudança no arranjo dos painéis. Agora ela é salva."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Windows",
+          "titulo": "Loja encontra o Node e o npm",
+          "texto": "A Loja de MCPs passa a reconhecer o npm instalado no Windows ao verificar, instalar e abrir servidores. Se ainda falhar no seu computador, use Relatar problema."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Conhecimento",
+          "titulo": "Indexação pedida não se perde",
+          "texto": "Pedir para indexar durante outra indexação era ignorado, e a tela podia ficar em “enfileirado”. Agora o pedido roda em seguida e a tela mostra quando terminou."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Navegação",
+          "titulo": "Bots volta para a lista de bots",
+          "texto": "Depois de abrir Fluxos pela busca de comandos, o botão Bots levava sempre de volta a Fluxos. Agora ele abre os bots."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Terminais",
+          "titulo": "Z Code e Kimi abrem com as suas preferências",
+          "texto": "Com preferências salvas ou no consumo Econômico, o terminal livre dessas CLIs fechava com “Não foi possível iniciar a orquestração”. Agora ele abre e pergunta antes de agir."
+        },
+        {
+          "tipo": "melhoria",
+          "area": "Uso",
+          "titulo": "Menos um aviso na primeira abertura",
+          "texto": "O cartão sobre a exibição compacta de uso saiu. Para trocar entre Compacto e Detalhado, use o menu Uso."
+        }
+      ]
+    },
+    {
       "versao": "0.6.5",
       "data": "2026-12-24",
       "titulo": "Entenda a entrega e continue em outra conta",
