@@ -2,6 +2,66 @@
   "esquema": 1,
   "versoes": [
     {
+      "versao": "0.7.1",
+      "data": "2027-01-02",
+      "titulo": "Digitação mais fluida e correções no Windows",
+      "resumo": "O terminal responde sem travadinhas, conversas encerradas voltam com um clique e o Windows recebe correções.",
+      "video": { "arquivo": "videos/v0.7.1.mp4", "capa": "videos/v0.7.1.jpg", "legendas": "videos/v0.7.1.vtt", "titulo": "Tour da 0.7.1: digitação mais fluida", "duracao": "0:51" },
+      "itens": [
+        {
+          "tipo": "novo",
+          "area": "Projetos",
+          "titulo": "Blood de fábrica",
+          "texto": "Peça “crie tal coisa em Blood” numa pasta vazia: o app instala o compilador, monta o projeto com servidor, banco e tela e segue a skill oficial da linguagem. Mac com Apple Silicon e Linux; no Windows a linguagem ainda é experimental.",
+          "destaque": true
+        },
+        {
+          "tipo": "desempenho",
+          "area": "Terminais",
+          "titulo": "Digitação sem travadinhas",
+          "texto": "O trabalho de fundo agora espera você parar de digitar, e o histórico das conversas é gravado sem ocupar a tela. Trocar de tela com vários agentes trabalhando também ficou mais fluido.",
+          "destaque": true
+        },
+        {
+          "tipo": "correcao",
+          "area": "Codex",
+          "titulo": "Status do Codex de volta no Windows",
+          "texto": "O Codex volta a mostrar se está trabalhando, esperando ou pronto. O cálculo de custo também volta a funcionar no app instalado."
+        },
+        {
+          "tipo": "correcao",
+          "area": "CLI própria",
+          "titulo": "A CLI do app abre no Windows",
+          "texto": "Ela usa o Node.js instalado no computador. Se ele faltar, o app explica o que instalar."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Harness",
+          "titulo": "Analisar encontra o Claude no Windows",
+          "texto": "O Claude instalado pelo npm agora é reconhecido ao analisar as regras e ao medir o consumo."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Orquestrador",
+          "titulo": "Entrega do agente não é mais recusada",
+          "texto": "O agente pode entregar usando o número da tarefa que aparece para ele. Se errar, recebe o código certo para tentar de novo."
+        },
+        {
+          "tipo": "correcao",
+          "area": "Navegador",
+          "titulo": "Orquestrador abre pelo navegador",
+          "texto": "Abra o Orquestrador do projeto uma vez no computador e ele passa a abrir também pelo navegador."
+        },
+        {
+          "tipo": "novo",
+          "area": "Terminais",
+          "titulo": "Retomar conversa",
+          "texto": "O painel de uma conversa encerrada ganhou o botão Retomar conversa. Use depois de reiniciar o computador para continuar de onde parou.",
+          "destaque": true
+        }
+      ]
+    },
+    {
       "versao": "0.7.0",
       "data": "2026-12-29",
       "titulo": "O app aprende com o seu trabalho",
